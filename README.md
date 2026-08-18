@@ -1,13 +1,22 @@
-🌐 [Português (Brasil)](README.pt_BR.md) | [Español](README.es.md)
+<div align="center">
 
 # 🎮 Mona Mayhem
 
-**VS Code & GitHub Copilot CLI Workshop** — Build a GitHub Contribution Battle Arena
+### Build a GitHub Contribution Battle Arena — with GitHub Copilot as your co-pilot
 
-A workshop template for building a retro arcade-themed website with Astro that compares GitHub contribution graphs of two users. This is the **starting point** — you'll build the app step by step using GitHub Copilot.
+🌐 [Português (Brasil)](README.pt_BR.md) · [Español](README.es.md)
 
 ![Mona Mayhem Screenshot](https://github.com/user-attachments/assets/5eca79e2-cb9f-4e93-aa0d-23666ebde3b7)
+
 *What you'll build by the end of the workshop*
+
+</div>
+
+## ✨ What is this?
+
+Two GitHub usernames step into the arena. Their contribution graphs go head-to-head in a retro arcade showdown. Only one octocat leaves victorious. 🏆
+
+This repo is a **hands-on workshop**, not a finished app. You start from this scaffold and build the whole game — API, UI, and retro-arcade polish — step by step, using GitHub Copilot to plan, code, design, and review along the way. It works whether you live in **VS Code** or the **terminal**.
 
 ## 📚 Workshop
 
@@ -36,7 +45,7 @@ The workshop supports two tracks — follow the one that matches your preferred 
    - **GitHub Copilot CLI:** clone your repo locally, install `copilot`, and work from your terminal.
 3. Follow the [workshop guide](workshop/00-overview.md)
 
-## Prerequisites
+## 🧰 Prerequisites
 
 ### Shared
 
@@ -55,14 +64,14 @@ The workshop supports two tracks — follow the one that matches your preferred 
 - Node.js 22+ if you plan to install the CLI via `npm install -g @github/copilot`
 - Or Homebrew / WinGet if you prefer a native package manager install
 
-## Technology Stack
+## 🛠️ Technology Stack
 
 - **Framework**: [Astro](https://astro.build/) v6
 - **Runtime**: Node.js with [@astrojs/node](https://docs.astro.build/en/guides/integrations-guide/node/) adapter
 - **Font**: Press Start 2P (retro gaming font)
 - **API**: GitHub's contribution graph API
 
-## Deployment Notes
+## 📦 Deployment Notes
 
 ### Current GitHub Pages setup
 
@@ -79,6 +88,6 @@ GitHub Pages is static hosting, so the Astro app should use static output.
 
 If you plan to keep API routes running in production, use a server platform instead of GitHub Pages (for example, Vercel, Netlify, or a Node host).
 
-## License
+## 📄 License
 
 MIT
